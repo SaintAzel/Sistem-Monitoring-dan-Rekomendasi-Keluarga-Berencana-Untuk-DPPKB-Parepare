@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kelola Konten - DPPKB Kota Parepare</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a2e0e6a57c.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <!-- Header atas -->
+  <header class="top-bar">
+    <div class="date-time">
+      <img src="assets/calender.png" alt="calendar" class="icon">
+      <span id="day-date"></span>
+      <img src="assets/clock.png" alt="clock" class="icon">
+      <span id="clock"></span>
+    </div>
+    <div class="marquee">
+      <span>Dinas Pengendalian Penduduk dan Keluarga Berencana Pemerintah Kota Parepare</span>
+    </div>
+  </header>
+
+  <!-- Navigasi -->
+  <nav class="main-nav">
+    <div class="logo">
+      <img src="assets/logo.png" alt="Logo DPPKB" />
+    </div>
+    <ul class="menu">
+      <li><a href="dashboard admin.html">Dashboard</a></li>
+      <li><a href="data konsultasi.html">Data Konsultasi</a></li>
+      <li><a class="active" href="manajemen edukasi.html">Kelola Konten</a></li>
+      <li><a href="laporan statistik.html">Laporan</a></li>
+    </ul>
+  </nav>
+
+  <!-- Konten utama -->
+  <div class="content-container kelola-konten">
+
+    <!-- Daftar konten -->
+    <div class="left-section" id="contentList">
+      <h2>Daftar Konten</h2>
+      <div class="empty-message">Belum ada konten diupload</div>
+
+      <div id="kontenCards" class="konten-grid">
+        <!-- Card konten akan di-render lewat script.js -->
+      </div>
+    </div>
+
+    <!-- Form tambah konten -->
+    <div class="right-section">
+      <h2>Tambah Konten Baru</h2>
+
+      <!-- enctype penting agar FormData berisi file -->
+      <form id="uploadForm" enctype="multipart/form-data">
+        
+        <!-- Pilihan kategori: gunakan dua checkbox terpisah nama 'edukasi' & 'informasi' -->
+        <div class="kategori-box">
+          <label class="checkbox-item">
+            <input type="checkbox" name="edukasi" id="kategoriEdukasi" value="1">
+            <span class="checkmark"></span> Edukasi
+          </label>
+
+          <label class="checkbox-item">
+            <input type="checkbox" name="informasi" id="kategoriInformasi" value="1">
+            <span class="checkmark"></span> Informasi
+          </label>
+        </div>
+
+        <!-- Upload gambar: name harus 'file' supaya backend request.files.get("file") menemukan -->
+        <div class="upload-box">
+          <input type="file" id="fileInput" name="file" accept="image/*" required hidden />
+          <label for="fileInput" class="upload-area">
+            <i class="fa-solid fa-upload"></i>
+            <p>Klik untuk upload gambar berita</p>
+          </label>
+        </div>
+
+        <!-- Input Judul -->
+        <input type="text" id="judul" name="judul" placeholder="Judul berita..." required>
+
+        <!-- Input Deskripsi -->
+        <textarea id="deskripsi" name="deskripsi" rows="4" placeholder="Tulis deskripsi berita..." required></textarea>
+
+        <button type="submit" class="upload-btn">Upload Konten</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal edit -->
+  <div class="modal" id="editModal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <h3>Edit Konten</h3>
+
+      <div class="kategori-box">
+        <label class="checkbox-item">
+          <input type="checkbox" id="editKategoriEdukasi" value="1">
+          <span class="checkmark"></span> Edukasi
+        </label>
+
+        <label class="checkbox-item">
+          <input type="checkbox" id="editKategoriInformasi" value="1">
+          <span class="checkmark"></span> Informasi
+        </label>
+      </div>
+
+      <input type="file" id="editFileInput" accept="image/*" />
+      <textarea id="editDescription" rows="3" placeholder="Ubah deskripsi..."></textarea>
+      <button class="upload-btn" id="saveChanges">Simpan Perubahan</button>
+    </div>
+  </div>
+  <script src="kelola konten.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

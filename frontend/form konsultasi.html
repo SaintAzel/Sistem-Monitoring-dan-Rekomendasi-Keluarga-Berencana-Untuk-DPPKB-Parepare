@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DPPKB Kota Parepare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header bagian atas -->
+  <header class="top-bar">
+    <div class="date-time">
+     <img src="assets/calender.png" alt="calendar" class="icon">
+      <span id="day-date"></span>
+      <img src="assets/clock.png" alt="clock" class="icon">
+      <span id="clock"></span>
+    </div>
+    <div class="marquee">
+      <span>Dinas Pengendalian Penduduk dan Keluarga Berencana Pemerintah Kota Parepare</span>
+    </div>
+  </header>
+
+  <!-- Header bagian bawah -->
+  <nav class="main-nav">
+    <div class="logo">
+      <img src="assets/logo.png" alt="Logo DPPKB" />
+    </div>
+    <ul class="menu">
+      <li><a href="beranda.html">Beranda</a></li>
+      <li class="dropdown">
+        <a href="#">Informasi </a>
+        <ul class="submenu">
+            <li><a href="list informasi.html">List Informasi</a></li>
+            <li><a href="#">Agenda</a></li>
+        </ul></li>
+      <li class="dropdown">
+        <a href="#">Profil DPPKB</a>
+        <ul class="submenu">
+             <li><a href="struktur organisasi.html">Struktur Organisasi</a></li>
+             <li><a href="tugas.html">Tugas Pokok &amp; Fungsi</a></li>
+        </ul>
+      </li>
+      <li><a href="edukasi.html">Edukasi</a></li>
+    </ul>
+  </nav>
+
+  <!-- FORM KONSULTASI -->
+  <section class="consult-form">
+    <h2>FORM KONSULTASI KELUARGA BERENCANA</h2>
+    <p>Isi data diri Anda untuk mendapatkan rekomendasi metode KB yang sesuai dengan kebutuhan dan kondisi kesehatan Anda.</p>
+    
+    <form id="kbForm">
+      <label for="nama">Nama Lengkap</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+
+      <label for="umur">Umur</label>
+      <input type="number" id="Umur" name="Umur" placeholder="Masukkan umur" required>
+
+      <div class="radio-group">
+        <label>Jenis Kelamin</label>
+        <div class="radio-options">
+          <label><input type="radio" name="gender" value="Laki-laki" required> Laki-laki</label>
+          <label><input type="radio" name="gender" value="Perempuan" required> Perempuan</label>
+        </div>
+      </div>
+
+      <div class="radio-group">
+        <label>Status Pernikahan</label>
+        <div class="radio-options">
+          <label><input type="radio" name="status" value="Menikah" required> Sudah Menikah</label>
+          <label><input type="radio" name="status" value="Belum Menikah" required> Belum Menikah</label>
+        </div>
+      </div>
+
+      <label for="anak">Jumlah Anak</label>
+      <select id="anak" name="anak">
+        <option value="">Pilih Jumlah Anak</option>
+        <option value="0">0</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3+</option>
+      </select>
+
+      <label for="penyakit">Riwayat Penyakit</label>
+      <select id="penyakit" name="penyakit">
+        <option value="">Pilih Riwayat Penyakit</option>
+        <option value="Tidak Ada">Tidak Ada</option>
+        <option value="Hipertensi">Hipertensi</option>
+        <option value="Anemia">Anemia</option>
+        <option value="Diabetes">Diabetes</option>
+        <option value="Jantung">Jantung</option>
+        <option value="Lainnya">Lainnya</option>
+      </select>
+
+      <label for="preferensi">Preferensi KB</label>
+      <select id="preferensi" name="preferensi">
+        <option value="">Pilih Preferensi KB</option>
+        <option value="Alami">Alami</option>
+        <option value="Hormonal">Hormonal</option>
+        <option value="Non-Hormonal">Non-Hormonal</option>
+      </select>
+
+      <div class="buttons">
+       <button type="reset" class="reset">Reset</button>
+       <button type="submit" class="consult-btn">SUBMIT</button>
+      </div>
+
+
+      <p class="note">*Data anda aman, hanya digunakan untuk memberikan rekomendasi konsultasi.</p>
+    </form>
+  </section>
+
+  <script src="form-konsultasi.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

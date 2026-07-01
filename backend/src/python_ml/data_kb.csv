@@ -1,0 +1,601 @@
+﻿Nama,Umur,Jenis_Kelamin,Status_Pernikahan,Jumlah_Anak,Riwayat_Penyakit,Preferensi_KB,Rekomendasi
+Responden_1,39,Laki-laki,Menikah,3,Lainnya,Alami,Pantang Berkala
+Responden_2,30,Laki-laki,Menikah,1,Diabetes,Hormonal,Kondom
+Responden_3,25,Laki-laki,Menikah,3,Anemia,Hormonal,Kondom
+Responden_4,32,Perempuan,Belum Menikah,0,Hipertensi,Non-Hormonal,IUD
+Responden_5,22,Perempuan,Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_6,39,Laki-laki,Menikah,4,Diabetes,Hormonal,Kondom
+Responden_7,20,Perempuan,Menikah,0,Diabetes,Non-Hormonal,IUD
+Responden_8,30,Laki-laki,Menikah,4,Anemia,Alami,Pantang Berkala
+Responden_9,19,Perempuan,Belum Menikah,0,Diabetes,Non-Hormonal,MOW
+Responden_10,19,Laki-laki,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_11,21,Laki-laki,Menikah,1,Lainnya,Non-Hormonal,MOP
+Responden_12,26,Perempuan,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_13,26,Laki-laki,Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_14,34,Laki-laki,Belum Menikah,0,Diabetes,Non-Hormonal,MOP
+Responden_15,33,Laki-laki,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_16,27,Perempuan,Belum Menikah,0,Anemia,Alami,Menyusui
+Responden_17,41,Laki-laki,Belum Menikah,0,Diabetes,Hormonal,Kondom
+Responden_18,45,Laki-laki,Menikah,4,Lainnya,Non-Hormonal,MOP
+Responden_19,37,Perempuan,Belum Menikah,0,Diabetes,Non-Hormonal,MOW
+Responden_20,28,Perempuan,Menikah,2,Hipertensi,Alami,Menyusui
+Responden_21,26,Perempuan,Menikah,2,Tidak Ada,Non-Hormonal,MOW
+Responden_22,26,Laki-laki,Menikah,2,Diabetes,Alami,Pantang Berkala
+Responden_23,21,Laki-laki,Belum Menikah,0,Diabetes,Hormonal,Kondom
+Responden_24,43,Perempuan,Menikah,1,Anemia,Alami,Menyusui
+Responden_25,36,Laki-laki,Menikah,1,Tidak Ada,Non-Hormonal,Kondom
+Responden_26,45,Perempuan,Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_27,27,Perempuan,Menikah,3,Anemia,Hormonal,Suntik KB
+Responden_28,27,Perempuan,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_29,41,Laki-laki,Belum Menikah,0,Hipertensi,Non-Hormonal,MOP
+Responden_30,28,Laki-laki,Menikah,2,Hipertensi,Alami,Pantang Berkala
+Responden_31,34,Perempuan,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_32,28,Laki-laki,Belum Menikah,0,Anemia,Non-Hormonal,Kondom
+Responden_33,22,Perempuan,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_34,33,Laki-laki,Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_35,45,Laki-laki,Belum Menikah,0,Hipertensi,Non-Hormonal,Kondom
+Responden_36,24,Perempuan,Belum Menikah,0,Hipertensi,Non-Hormonal,MOW
+Responden_37,28,Perempuan,Menikah,1,Lainnya,Hormonal,Pil KB
+Responden_38,41,Perempuan,Menikah,2,Hipertensi,Alami,Menyusui
+Responden_39,31,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_40,20,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_41,32,Perempuan,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_42,43,Laki-laki,Belum Menikah,0,Diabetes,Non-Hormonal,Kondom
+Responden_43,42,Perempuan,Menikah,1,Hipertensi,Hormonal,Implan
+Responden_44,18,Laki-laki,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_45,38,Perempuan,Menikah,1,Tidak Ada,Hormonal,Pil KB
+Responden_46,27,Perempuan,Belum Menikah,0,Diabetes,Non-Hormonal,IUD
+Responden_47,18,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_48,35,Laki-laki,Belum Menikah,0,Hipertensi,Hormonal,Kondom
+Responden_49,24,Laki-laki,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_50,24,Laki-laki,Menikah,4,Hipertensi,Alami,Pantang Berkala
+Responden_51,24,Laki-laki,Menikah,4,Lainnya,Non-Hormonal,MOP
+Responden_52,38,Perempuan,Belum Menikah,0,Diabetes,Non-Hormonal,MOW
+Responden_53,22,Laki-laki,Belum Menikah,0,Hipertensi,Hormonal,Kondom
+Responden_54,41,Laki-laki,Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_55,24,Perempuan,Menikah,3,Diabetes,Non-Hormonal,MOW
+Responden_56,25,Laki-laki,Menikah,3,Hipertensi,Hormonal,Kondom
+Responden_57,34,Perempuan,Menikah,1,Lainnya,Hormonal,Pil KB
+Responden_58,45,Perempuan,Belum Menikah,0,Diabetes,Non-Hormonal,IUD
+Responden_59,22,Laki-laki,Belum Menikah,0,Diabetes,Hormonal,Kondom
+Responden_60,41,Laki-laki,Menikah,2,Lainnya,Hormonal,Kondom
+Responden_61,27,Perempuan,Belum Menikah,0,Tidak Ada,Non-Hormonal,MOW
+Responden_62,35,Laki-laki,Belum Menikah,0,Anemia,Non-Hormonal,Kondom
+Responden_63,43,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_64,32,Perempuan,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_65,18,Laki-laki,Menikah,1,Hipertensi,Non-Hormonal,Kondom
+Responden_66,36,Perempuan,Menikah,3,Diabetes,Alami,Pantang Berkala
+Responden_67,18,Perempuan,Menikah,4,Anemia,Hormonal,Pil KB
+Responden_68,32,Perempuan,Belum Menikah,0,Hipertensi,Non-Hormonal,IUD
+Responden_69,18,Laki-laki,Belum Menikah,0,Tidak Ada,Hormonal,Kondom
+Responden_70,39,Perempuan,Menikah,2,Anemia,Non-Hormonal,IUD
+Responden_71,27,Perempuan,Menikah,4,Anemia,Hormonal,Implan
+Responden_72,37,Laki-laki,Menikah,0,Lainnya,Hormonal,Kondom
+Responden_73,30,Perempuan,Menikah,1,Anemia,Non-Hormonal,IUD
+Responden_74,19,Perempuan,Menikah,3,Hipertensi,Hormonal,Suntik KB
+Responden_75,23,Laki-laki,Menikah,4,Lainnya,Hormonal,Kondom
+Responden_76,41,Perempuan,Belum Menikah,0,Lainnya,Non-Hormonal,IUD
+Responden_77,22,Perempuan,Belum Menikah,0,Diabetes,Hormonal,Pil KB
+Responden_78,40,Perempuan,Belum Menikah,0,Lainnya,Alami,Menyusui
+Responden_79,26,Laki-laki,Belum Menikah,0,Diabetes,Hormonal,Kondom
+Responden_80,24,Perempuan,Menikah,0,Anemia,Hormonal,Implan
+Responden_81,44,Perempuan,Belum Menikah,0,Hipertensi,Alami,Menyusui
+Responden_82,32,Perempuan,Belum Menikah,0,Diabetes,Hormonal,Pil KB
+Responden_83,44,Laki-laki,Menikah,2,Anemia,Hormonal,Kondom
+Responden_84,29,Laki-laki,Menikah,4,Hipertensi,Hormonal,Kondom
+Responden_85,21,Perempuan,Menikah,3,Hipertensi,Alami,Menyusui
+Responden_86,43,Perempuan,Menikah,3,Tidak Ada,Hormonal,Implan
+Responden_87,19,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_88,19,Perempuan,Belum Menikah,0,Lainnya,Hormonal,Implan
+Responden_89,26,Laki-laki,Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_90,35,Perempuan,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_91,26,Perempuan,Belum Menikah,0,Diabetes,Hormonal,Suntik KB
+Responden_92,45,Perempuan,Menikah,0,Anemia,Non-Hormonal,IUD
+Responden_93,30,Perempuan,Menikah,0,Anemia,Alami,Menyusui
+Responden_94,33,Laki-laki,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_95,23,Perempuan,Belum Menikah,0,Tidak Ada,Hormonal,Suntik KB
+Responden_96,38,Perempuan,Belum Menikah,0,Hipertensi,Non-Hormonal,MOW
+Responden_97,39,Perempuan,Menikah,2,Lainnya,Hormonal,Suntik KB
+Responden_98,22,Laki-laki,Belum Menikah,0,Diabetes,Non-Hormonal,MOP
+Responden_99,39,Laki-laki,Belum Menikah,0,Anemia,Hormonal,Kondom
+Responden_100,32,Perempuan,Belum Menikah,0,Diabetes,Non-Hormonal,MOW
+Responden_101,32,Perempuan,Belum Menikah,0,Lainnya,Non-Hormonal,MOW
+Responden_102,23,Perempuan,Menikah,4,Diabetes,Alami,Pantang Berkala
+Responden_103,42,Perempuan,Menikah,3,Tidak Ada,Hormonal,Pil KB
+Responden_104,26,Laki-laki,Menikah,1,Lainnya,Non-Hormonal,Kondom
+Responden_105,21,Perempuan,Belum Menikah,0,Tidak Ada,Hormonal,Suntik KB
+Responden_106,44,Perempuan,Belum Menikah,0,Hipertensi,Non-Hormonal,IUD
+Responden_107,45,Laki-laki,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_108,23,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_109,39,Laki-laki,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_110,25,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_111,20,Perempuan,Belum Menikah,0,Anemia,Hormonal,Implan
+Responden_112,34,Laki-laki,Menikah,2,Tidak Ada,Alami,Pantang Berkala
+Responden_113,34,Laki-laki,Belum Menikah,0,Tidak Ada,Non-Hormonal,Kondom
+Responden_114,45,Perempuan,Belum Menikah,0,Anemia,Hormonal,Suntik KB
+Responden_115,35,Laki-laki,Belum Menikah,0,Anemia,Hormonal,Kondom
+Responden_116,29,Perempuan,Menikah,0,Hipertensi,Hormonal,Pil KB
+Responden_117,30,Laki-laki,Menikah,0,Tidak Ada,Non-Hormonal,MOP
+Responden_118,32,Laki-laki,Menikah,0,Diabetes,Hormonal,Kondom
+Responden_119,19,Laki-laki,Belum Menikah,0,Diabetes,Non-Hormonal,MOP
+Responden_120,38,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Suntik KB
+Responden_121,40,Laki-laki,Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_122,24,Laki-laki,Menikah,2,Anemia,Non-Hormonal,Kondom
+Responden_123,33,Laki-laki,Belum Menikah,0,Lainnya,Non-Hormonal,MOP
+Responden_124,22,Laki-laki,Menikah,3,Diabetes,Hormonal,Kondom
+Responden_125,39,Perempuan,Menikah,3,Tidak Ada,Non-Hormonal,IUD
+Responden_126,32,Perempuan,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_127,20,Laki-laki,Menikah,1,Anemia,Alami,Pantang Berkala
+Responden_128,25,Laki-laki,Menikah,2,Tidak Ada,Non-Hormonal,Kondom
+Responden_129,35,Perempuan,Belum Menikah,0,Anemia,Alami,Menyusui
+Responden_130,18,Perempuan,Menikah,4,Tidak Ada,Alami,Menyusui
+Responden_131,35,Laki-laki,Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_132,36,Laki-laki,Belum Menikah,0,Diabetes,Non-Hormonal,MOP
+Responden_133,42,Perempuan,Belum Menikah,0,Anemia,Non-Hormonal,MOW
+Responden_134,35,Perempuan,Belum Menikah,0,Hipertensi,Alami,Menyusui
+Responden_135,38,Perempuan,Menikah,4,Lainnya,Hormonal,Suntik KB
+Responden_136,41,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_137,25,Perempuan,Menikah,1,Anemia,Alami,Menyusui
+Responden_138,18,Laki-laki,Menikah,0,Tidak Ada,Non-Hormonal,MOP
+Responden_139,33,Laki-laki,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_140,18,Laki-laki,Menikah,1,Anemia,Non-Hormonal,MOP
+Responden_141,29,Perempuan,Menikah,0,Anemia,Hormonal,Pil KB
+Responden_142,35,Laki-laki,Menikah,3,Anemia,Hormonal,Kondom
+Responden_143,27,Laki-laki,Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_144,35,Laki-laki,Belum Menikah,0,Diabetes,Hormonal,Kondom
+Responden_145,22,Perempuan,Belum Menikah,0,Lainnya,Non-Hormonal,MOW
+Responden_146,38,Laki-laki,Menikah,2,Lainnya,Alami,Pantang Berkala
+Responden_147,41,Laki-laki,Menikah,2,Hipertensi,Alami,Pantang Berkala
+Responden_148,18,Perempuan,Menikah,4,Hipertensi,Alami,Menyusui
+Responden_149,40,Laki-laki,Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_150,29,Laki-laki,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_151,34,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_152,37,Laki-laki,Menikah,2,Diabetes,Non-Hormonal,MOP
+Responden_153,27,Perempuan,Belum Menikah,0,Tidak Ada,Non-Hormonal,IUD
+Responden_154,41,Laki-laki,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_155,26,Laki-laki,Menikah,3,Lainnya,Hormonal,Kondom
+Responden_156,42,Laki-laki,Menikah,0,Hipertensi,Non-Hormonal,MOP
+Responden_157,24,Laki-laki,Menikah,0,Anemia,Hormonal,Kondom
+Responden_158,45,Laki-laki,Menikah,0,Diabetes,Hormonal,Kondom
+Responden_159,29,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_160,28,Laki-laki,Menikah,3,Tidak Ada,Non-Hormonal,MOP
+Responden_161,32,Laki-laki,Belum Menikah,0,Anemia,Hormonal,Kondom
+Responden_162,18,Laki-laki,Belum Menikah,0,Tidak Ada,Non-Hormonal,Kondom
+Responden_163,39,Perempuan,Menikah,0,Diabetes,Hormonal,Implan
+Responden_164,34,Perempuan,Belum Menikah,0,Lainnya,Hormonal,Implan
+Responden_165,40,Laki-laki,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_166,36,Perempuan,Belum Menikah,0,Lainnya,Non-Hormonal,MOW
+Responden_167,31,Perempuan,Belum Menikah,0,Anemia,Non-Hormonal,IUD
+Responden_168,22,Perempuan,Belum Menikah,0,Anemia,Hormonal,Implan
+Responden_169,34,Perempuan,Belum Menikah,0,Lainnya,Hormonal,Suntik KB
+Responden_170,34,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_171,30,Laki-laki,Belum Menikah,0,Diabetes,Non-Hormonal,Kondom
+Responden_172,27,Laki-laki,Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_173,19,Laki-laki,Belum Menikah,0,Anemia,Non-Hormonal,MOP
+Responden_174,29,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Pil KB
+Responden_175,23,Laki-laki,Menikah,1,Lainnya,Alami,Pantang Berkala
+Responden_176,26,Perempuan,Menikah,0,Tidak Ada,Non-Hormonal,IUD
+Responden_177,31,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Implan
+Responden_178,34,Laki-laki,Menikah,1,Hipertensi,Non-Hormonal,MOP
+Responden_179,39,Perempuan,Menikah,3,Hipertensi,Non-Hormonal,IUD
+Responden_180,37,Laki-laki,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_181,20,Laki-laki,Menikah,1,Anemia,Non-Hormonal,MOP
+Responden_182,20,Laki-laki,Belum Menikah,0,Hipertensi,Non-Hormonal,MOP
+Responden_183,43,Perempuan,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_184,34,Laki-laki,Menikah,2,Diabetes,Hormonal,Kondom
+Responden_185,29,Perempuan,Menikah,3,Tidak Ada,Hormonal,Pil KB
+Responden_186,20,Perempuan,Menikah,1,Hipertensi,Hormonal,Pil KB
+Responden_187,41,Perempuan,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_188,31,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_189,28,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_190,31,Perempuan,Belum Menikah,0,Diabetes,Alami,Menyusui
+Responden_191,43,Laki-laki,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_192,20,Perempuan,Belum Menikah,0,Hipertensi,Non-Hormonal,IUD
+Responden_193,43,Laki-laki,Menikah,4,Diabetes,Non-Hormonal,Kondom
+Responden_194,43,Perempuan,Menikah,4,Hipertensi,Non-Hormonal,IUD
+Responden_195,26,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_196,40,Laki-laki,Belum Menikah,0,Hipertensi,Non-Hormonal,Kondom
+Responden_197,45,Perempuan,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_198,37,Laki-laki,Menikah,4,Anemia,Non-Hormonal,Kondom
+Responden_199,44,Laki-laki,Menikah,4,Lainnya,Non-Hormonal,Kondom
+Responden_200,35,Perempuan,Menikah,4,Lainnya,Hormonal,Suntik KB
+Responden_201,28,Laki-laki,Menikah,4,Hipertensi,Non-Hormonal,Kondom
+Responden_202,45,Perempuan,Menikah,3,Hipertensi,Hormonal,Suntik KB
+Responden_203,25,Perempuan,Belum Menikah,0,Anemia,Hormonal,Implan
+Responden_204,25,Perempuan,Belum Menikah,0,Anemia,Hormonal,Pil KB
+Responden_205,26,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_206,22,Perempuan,Belum Menikah,0,Diabetes,Alami,Menyusui
+Responden_207,44,Laki-laki,Menikah,0,Tidak Ada,Non-Hormonal,Kondom
+Responden_208,43,Laki-laki,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_209,27,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_210,40,Laki-laki,Belum Menikah,0,Lainnya,Non-Hormonal,Kondom
+Responden_211,26,Laki-laki,Belum Menikah,0,Hipertensi,Hormonal,Kondom
+Responden_212,20,Perempuan,Belum Menikah,0,Lainnya,Hormonal,Suntik KB
+Responden_213,32,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_214,41,Laki-laki,Menikah,1,Lainnya,Alami,Pantang Berkala
+Responden_215,27,Perempuan,Menikah,4,Hipertensi,Alami,Pantang Berkala
+Responden_216,23,Laki-laki,Menikah,4,Hipertensi,Alami,Pantang Berkala
+Responden_217,37,Laki-laki,Menikah,1,Anemia,Hormonal,Kondom
+Responden_218,33,Perempuan,Menikah,4,Tidak Ada,Non-Hormonal,MOW
+Responden_219,26,Laki-laki,Belum Menikah,0,Lainnya,Hormonal,Kondom
+Responden_220,27,Laki-laki,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_221,23,Laki-laki,Belum Menikah,0,Lainnya,Hormonal,Kondom
+Responden_222,29,Laki-laki,Menikah,1,Diabetes,Non-Hormonal,MOP
+Responden_223,39,Perempuan,Belum Menikah,0,Anemia,Hormonal,Implan
+Responden_224,38,Perempuan,Belum Menikah,0,Lainnya,Non-Hormonal,IUD
+Responden_225,29,Perempuan,Belum Menikah,0,Hipertensi,Alami,Menyusui
+Responden_226,38,Perempuan,Menikah,2,Tidak Ada,Hormonal,Suntik KB
+Responden_227,33,Perempuan,Menikah,0,Anemia,Hormonal,Implan
+Responden_228,38,Perempuan,Menikah,0,Tidak Ada,Hormonal,Pil KB
+Responden_229,40,Perempuan,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_230,42,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_231,34,Laki-laki,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_232,30,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Implan
+Responden_233,27,Laki-laki,Belum Menikah,0,Lainnya,Hormonal,Kondom
+Responden_234,38,Laki-laki,Menikah,0,Diabetes,Hormonal,Kondom
+Responden_235,39,Perempuan,Menikah,0,Lainnya,Non-Hormonal,MOW
+Responden_236,19,Laki-laki,Belum Menikah,0,Tidak Ada,Hormonal,Kondom
+Responden_237,26,Laki-laki,Menikah,4,Diabetes,Alami,Pantang Berkala
+Responden_238,39,Perempuan,Belum Menikah,0,Lainnya,Non-Hormonal,IUD
+Responden_239,40,Laki-laki,Menikah,1,Lainnya,Non-Hormonal,Kondom
+Responden_240,27,Laki-laki,Belum Menikah,0,Diabetes,Hormonal,Kondom
+Responden_241,44,Laki-laki,Menikah,4,Tidak Ada,Non-Hormonal,Kondom
+Responden_242,35,Perempuan,Menikah,3,Tidak Ada,Hormonal,Suntik KB
+Responden_243,38,Perempuan,Belum Menikah,0,Lainnya,Hormonal,Pil KB
+Responden_244,44,Laki-laki,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_245,19,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Menyusui
+Responden_246,36,Perempuan,Belum Menikah,0,Lainnya,Hormonal,Pil KB
+Responden_247,41,Laki-laki,Menikah,0,Anemia,Hormonal,Kondom
+Responden_248,19,Perempuan,Menikah,2,Diabetes,Alami,Pantang Berkala
+Responden_249,45,Laki-laki,Belum Menikah,0,Hipertensi,Non-Hormonal,Kondom
+Responden_250,36,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_251,34,Laki-laki,Menikah,0,Diabetes,Hormonal,Kondom
+Responden_252,45,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Pil KB
+Responden_253,25,Perempuan,Menikah,2,Lainnya,Alami,Pantang Berkala
+Responden_254,19,Perempuan,Menikah,1,Diabetes,Hormonal,Pil KB
+Responden_255,31,Perempuan,Belum Menikah,0,Hipertensi,Alami,Menyusui
+Responden_256,38,Perempuan,Menikah,3,Anemia,Alami,Menyusui
+Responden_257,20,Perempuan,Menikah,4,Lainnya,Alami,Pantang Berkala
+Responden_258,44,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_259,26,Laki-laki,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_260,30,Laki-laki,Menikah,3,Tidak Ada,Alami,Pantang Berkala
+Responden_261,30,Perempuan,Menikah,0,Hipertensi,Hormonal,Suntik KB
+Responden_262,21,Perempuan,Menikah,4,Tidak Ada,Alami,Pantang Berkala
+Responden_263,18,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_264,19,Perempuan,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_265,24,Laki-laki,Belum Menikah,0,Hipertensi,Hormonal,Kondom
+Responden_266,22,Laki-laki,Menikah,0,Diabetes,Hormonal,Kondom
+Responden_267,18,Laki-laki,Belum Menikah,0,Tidak Ada,Hormonal,Kondom
+Responden_268,29,Perempuan,Menikah,4,Anemia,Hormonal,Pil KB
+Responden_269,40,Laki-laki,Belum Menikah,0,Anemia,Non-Hormonal,Kondom
+Responden_270,28,Perempuan,Belum Menikah,0,Hipertensi,Non-Hormonal,MOW
+Responden_271,35,Perempuan,Menikah,3,Diabetes,Non-Hormonal,MOW
+Responden_272,45,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_273,44,Perempuan,Menikah,3,Anemia,Non-Hormonal,MOW
+Responden_274,40,Laki-laki,Belum Menikah,0,Anemia,Hormonal,Kondom
+Responden_275,28,Perempuan,Belum Menikah,0,Hipertensi,Alami,Menyusui
+Responden_276,34,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_277,37,Perempuan,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_278,24,Laki-laki,Belum Menikah,0,Anemia,Hormonal,Kondom
+Responden_279,34,Laki-laki,Menikah,4,Lainnya,Non-Hormonal,Kondom
+Responden_280,31,Laki-laki,Belum Menikah,0,Lainnya,Non-Hormonal,Kondom
+Responden_281,33,Laki-laki,Belum Menikah,0,Anemia,Hormonal,Kondom
+Responden_282,25,Perempuan,Belum Menikah,0,Diabetes,Non-Hormonal,MOW
+Responden_283,33,Laki-laki,Menikah,4,Diabetes,Non-Hormonal,MOP
+Responden_284,29,Perempuan,Belum Menikah,0,Hipertensi,Non-Hormonal,MOW
+Responden_285,22,Perempuan,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_286,38,Perempuan,Belum Menikah,0,Anemia,Non-Hormonal,MOW
+Responden_287,24,Laki-laki,Menikah,3,Tidak Ada,Alami,Pantang Berkala
+Responden_288,37,Laki-laki,Belum Menikah,0,Hipertensi,Hormonal,Kondom
+Responden_289,25,Laki-laki,Belum Menikah,0,Hipertensi,Hormonal,Kondom
+Responden_290,31,Laki-laki,Belum Menikah,0,Hipertensi,Non-Hormonal,MOP
+Responden_291,18,Perempuan,Belum Menikah,0,Anemia,Non-Hormonal,IUD
+Responden_292,19,Laki-laki,Menikah,2,Anemia,Non-Hormonal,MOP
+Responden_293,38,Perempuan,Belum Menikah,0,Hipertensi,Alami,Menyusui
+Responden_294,26,Laki-laki,Menikah,2,Hipertensi,Hormonal,Kondom
+Responden_295,45,Perempuan,Menikah,3,Anemia,Non-Hormonal,IUD
+Responden_296,43,Laki-laki,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_297,30,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Implan
+Responden_298,27,Perempuan,Belum Menikah,0,Anemia,Hormonal,Pil KB
+Responden_299,21,Laki-laki,Menikah,1,Tidak Ada,Non-Hormonal,Kondom
+Responden_300,18,Perempuan,Menikah,0,Anemia,Non-Hormonal,IUD
+Responden_301,45,Perempuan,Menikah,3,Anemia,Alami,Menyusui
+Responden_302,43,Laki-laki,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_303,22,Laki-laki,Belum Menikah,0,Tidak Ada,Non-Hormonal,MOP
+Responden_304,21,Laki-laki,Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_305,20,Perempuan,Menikah,3,Lainnya,Hormonal,Suntik KB
+Responden_306,39,Laki-laki,Menikah,0,Lainnya,Non-Hormonal,MOP
+Responden_307,37,Perempuan,Menikah,1,Anemia,Alami,Pantang Berkala
+Responden_308,39,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Suntik KB
+Responden_309,35,Perempuan,Menikah,0,Lainnya,Alami,Menyusui
+Responden_310,18,Perempuan,Menikah,1,Lainnya,Hormonal,Suntik KB
+Responden_311,39,Perempuan,Menikah,1,Lainnya,Non-Hormonal,IUD
+Responden_312,41,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_313,23,Perempuan,Belum Menikah,0,Hipertensi,Alami,Menyusui
+Responden_314,36,Laki-laki,Belum Menikah,0,Hipertensi,Non-Hormonal,MOP
+Responden_315,29,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_316,24,Laki-laki,Menikah,1,Lainnya,Non-Hormonal,MOP
+Responden_317,35,Laki-laki,Menikah,2,Lainnya,Alami,Pantang Berkala
+Responden_318,45,Perempuan,Menikah,1,Diabetes,Non-Hormonal,IUD
+Responden_319,38,Perempuan,Menikah,2,Tidak Ada,Alami,Menyusui
+Responden_320,25,Perempuan,Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_321,23,Perempuan,Menikah,4,Diabetes,Non-Hormonal,MOW
+Responden_322,45,Laki-laki,Menikah,1,Tidak Ada,Non-Hormonal,MOP
+Responden_323,44,Perempuan,Menikah,4,Diabetes,Non-Hormonal,IUD
+Responden_324,20,Laki-laki,Menikah,4,Tidak Ada,Alami,Pantang Berkala
+Responden_325,26,Laki-laki,Menikah,2,Tidak Ada,Hormonal,Kondom
+Responden_326,33,Perempuan,Belum Menikah,0,Tidak Ada,Non-Hormonal,IUD
+Responden_327,36,Laki-laki,Menikah,4,Lainnya,Hormonal,Kondom
+Responden_328,28,Laki-laki,Menikah,0,Tidak Ada,Hormonal,Kondom
+Responden_329,45,Perempuan,Menikah,3,Diabetes,Alami,Menyusui
+Responden_330,39,Laki-laki,Belum Menikah,0,Tidak Ada,Non-Hormonal,Kondom
+Responden_331,36,Laki-laki,Menikah,2,Hipertensi,Hormonal,Kondom
+Responden_332,24,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Menyusui
+Responden_333,35,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_334,27,Perempuan,Menikah,0,Hipertensi,Non-Hormonal,MOW
+Responden_335,30,Laki-laki,Menikah,2,Anemia,Alami,Pantang Berkala
+Responden_336,33,Perempuan,Menikah,4,Lainnya,Hormonal,Implan
+Responden_337,21,Perempuan,Menikah,3,Diabetes,Hormonal,Suntik KB
+Responden_338,24,Perempuan,Menikah,4,Diabetes,Hormonal,Suntik KB
+Responden_339,21,Perempuan,Belum Menikah,0,Diabetes,Non-Hormonal,MOW
+Responden_340,19,Laki-laki,Belum Menikah,0,Lainnya,Non-Hormonal,MOP
+Responden_341,31,Laki-laki,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_342,23,Laki-laki,Belum Menikah,0,Lainnya,Non-Hormonal,MOP
+Responden_343,33,Laki-laki,Menikah,3,Hipertensi,Hormonal,Kondom
+Responden_344,27,Perempuan,Belum Menikah,0,Anemia,Alami,Menyusui
+Responden_345,44,Perempuan,Menikah,3,Diabetes,Alami,Pantang Berkala
+Responden_346,45,Laki-laki,Menikah,4,Anemia,Hormonal,Kondom
+Responden_347,31,Perempuan,Belum Menikah,0,Lainnya,Alami,Menyusui
+Responden_348,42,Laki-laki,Menikah,2,Tidak Ada,Hormonal,Kondom
+Responden_349,28,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_350,19,Perempuan,Menikah,1,Diabetes,Non-Hormonal,IUD
+Responden_351,28,Perempuan,Menikah,1,Diabetes,Non-Hormonal,IUD
+Responden_352,35,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Menyusui
+Responden_353,42,Laki-laki,Menikah,1,Diabetes,Hormonal,Kondom
+Responden_354,24,Perempuan,Menikah,1,Anemia,Hormonal,Suntik KB
+Responden_355,23,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Implan
+Responden_356,45,Laki-laki,Menikah,4,Lainnya,Non-Hormonal,MOP
+Responden_357,43,Perempuan,Belum Menikah,0,Lainnya,Hormonal,Pil KB
+Responden_358,22,Perempuan,Belum Menikah,0,Diabetes,Hormonal,Pil KB
+Responden_359,45,Perempuan,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_360,18,Perempuan,Menikah,2,Anemia,Non-Hormonal,MOW
+Responden_361,28,Laki-laki,Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_362,36,Perempuan,Belum Menikah,0,Tidak Ada,Non-Hormonal,MOW
+Responden_363,42,Perempuan,Belum Menikah,0,Tidak Ada,Hormonal,Pil KB
+Responden_364,39,Perempuan,Belum Menikah,0,Diabetes,Non-Hormonal,IUD
+Responden_365,36,Perempuan,Menikah,2,Lainnya,Hormonal,Implan
+Responden_366,45,Perempuan,Belum Menikah,0,Anemia,Non-Hormonal,IUD
+Responden_367,43,Perempuan,Menikah,4,Anemia,Non-Hormonal,IUD
+Responden_368,34,Laki-laki,Menikah,4,Diabetes,Hormonal,Kondom
+Responden_369,28,Laki-laki,Menikah,4,Diabetes,Alami,Pantang Berkala
+Responden_370,22,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_371,24,Perempuan,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_372,18,Laki-laki,Menikah,2,Tidak Ada,Non-Hormonal,MOP
+Responden_373,43,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_374,33,Laki-laki,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_375,30,Laki-laki,Menikah,3,Tidak Ada,Hormonal,Kondom
+Responden_376,19,Perempuan,Menikah,0,Tidak Ada,Non-Hormonal,MOW
+Responden_377,20,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_378,38,Perempuan,Menikah,4,Hipertensi,Hormonal,Pil KB
+Responden_379,21,Laki-laki,Menikah,2,Hipertensi,Non-Hormonal,Kondom
+Responden_380,25,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Suntik KB
+Responden_381,39,Laki-laki,Belum Menikah,0,Lainnya,Non-Hormonal,Kondom
+Responden_382,27,Perempuan,Belum Menikah,0,Hipertensi,Non-Hormonal,IUD
+Responden_383,20,Laki-laki,Menikah,3,Tidak Ada,Alami,Pantang Berkala
+Responden_384,42,Perempuan,Belum Menikah,0,Tidak Ada,Non-Hormonal,MOW
+Responden_385,44,Laki-laki,Menikah,3,Lainnya,Hormonal,Kondom
+Responden_386,28,Laki-laki,Belum Menikah,0,Hipertensi,Hormonal,Kondom
+Responden_387,20,Laki-laki,Menikah,3,Hipertensi,Non-Hormonal,Kondom
+Responden_388,37,Laki-laki,Menikah,2,Hipertensi,Hormonal,Kondom
+Responden_389,28,Laki-laki,Belum Menikah,0,Diabetes,Hormonal,Kondom
+Responden_390,44,Perempuan,Belum Menikah,0,Tidak Ada,Hormonal,Implan
+Responden_391,36,Laki-laki,Belum Menikah,0,Tidak Ada,Non-Hormonal,MOP
+Responden_392,19,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_393,35,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Implan
+Responden_394,21,Laki-laki,Menikah,2,Diabetes,Alami,Pantang Berkala
+Responden_395,23,Laki-laki,Belum Menikah,0,Diabetes,Non-Hormonal,Kondom
+Responden_396,20,Perempuan,Belum Menikah,0,Diabetes,Hormonal,Pil KB
+Responden_397,37,Laki-laki,Menikah,1,Diabetes,Alami,Pantang Berkala
+Responden_398,40,Perempuan,Belum Menikah,0,Diabetes,Alami,Menyusui
+Responden_399,23,Laki-laki,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_400,25,Perempuan,Menikah,4,Lainnya,Hormonal,Implan
+Responden_401,32,Perempuan,Belum Menikah,0,Tidak Ada,Non-Hormonal,MOW
+Responden_402,35,Perempuan,Belum Menikah,0,Diabetes,Alami,Menyusui
+Responden_403,38,Perempuan,Menikah,1,Hipertensi,Non-Hormonal,MOW
+Responden_404,35,Perempuan,Belum Menikah,0,Lainnya,Alami,Menyusui
+Responden_405,45,Laki-laki,Belum Menikah,0,Diabetes,Non-Hormonal,Kondom
+Responden_406,20,Perempuan,Menikah,3,Tidak Ada,Non-Hormonal,MOW
+Responden_407,38,Perempuan,Belum Menikah,0,Lainnya,Non-Hormonal,MOW
+Responden_408,28,Perempuan,Menikah,3,Lainnya,Non-Hormonal,IUD
+Responden_409,39,Perempuan,Menikah,2,Anemia,Alami,Menyusui
+Responden_410,18,Perempuan,Menikah,4,Anemia,Alami,Menyusui
+Responden_411,38,Perempuan,Menikah,4,Tidak Ada,Hormonal,Implan
+Responden_412,36,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_413,40,Perempuan,Belum Menikah,0,Anemia,Non-Hormonal,IUD
+Responden_414,42,Laki-laki,Belum Menikah,0,Hipertensi,Non-Hormonal,Kondom
+Responden_415,34,Perempuan,Belum Menikah,0,Diabetes,Hormonal,Suntik KB
+Responden_416,39,Perempuan,Menikah,2,Diabetes,Alami,Menyusui
+Responden_417,38,Perempuan,Menikah,3,Anemia,Alami,Menyusui
+Responden_418,26,Laki-laki,Menikah,4,Lainnya,Alami,Pantang Berkala
+Responden_419,34,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_420,27,Perempuan,Belum Menikah,0,Diabetes,Alami,Menyusui
+Responden_421,40,Perempuan,Menikah,1,Diabetes,Hormonal,Pil KB
+Responden_422,20,Perempuan,Belum Menikah,0,Tidak Ada,Non-Hormonal,MOW
+Responden_423,27,Laki-laki,Menikah,2,Tidak Ada,Non-Hormonal,Kondom
+Responden_424,21,Perempuan,Belum Menikah,0,Anemia,Hormonal,Pil KB
+Responden_425,39,Perempuan,Menikah,2,Lainnya,Alami,Menyusui
+Responden_426,34,Perempuan,Belum Menikah,0,Tidak Ada,Non-Hormonal,IUD
+Responden_427,45,Perempuan,Menikah,1,Hipertensi,Non-Hormonal,MOW
+Responden_428,24,Perempuan,Belum Menikah,0,Tidak Ada,Hormonal,Implan
+Responden_429,40,Laki-laki,Menikah,1,Anemia,Hormonal,Kondom
+Responden_430,19,Perempuan,Menikah,4,Lainnya,Alami,Menyusui
+Responden_431,37,Perempuan,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_432,36,Laki-laki,Menikah,2,Tidak Ada,Non-Hormonal,Kondom
+Responden_433,34,Perempuan,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_434,43,Laki-laki,Menikah,1,Lainnya,Hormonal,Kondom
+Responden_435,40,Laki-laki,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_436,38,Perempuan,Menikah,0,Anemia,Non-Hormonal,MOW
+Responden_437,29,Laki-laki,Menikah,1,Tidak Ada,Hormonal,Kondom
+Responden_438,44,Perempuan,Menikah,4,Diabetes,Alami,Menyusui
+Responden_439,38,Perempuan,Menikah,4,Lainnya,Hormonal,Suntik KB
+Responden_440,33,Laki-laki,Belum Menikah,0,Lainnya,Hormonal,Kondom
+Responden_441,43,Perempuan,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_442,18,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_443,37,Perempuan,Menikah,1,Tidak Ada,Alami,Menyusui
+Responden_444,35,Perempuan,Belum Menikah,0,Diabetes,Hormonal,Pil KB
+Responden_445,25,Laki-laki,Belum Menikah,0,Diabetes,Non-Hormonal,MOP
+Responden_446,43,Laki-laki,Menikah,2,Hipertensi,Alami,Pantang Berkala
+Responden_447,42,Laki-laki,Belum Menikah,0,Lainnya,Non-Hormonal,Kondom
+Responden_448,21,Perempuan,Belum Menikah,0,Anemia,Non-Hormonal,IUD
+Responden_449,37,Laki-laki,Menikah,1,Tidak Ada,Hormonal,Kondom
+Responden_450,34,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Menyusui
+Responden_451,45,Perempuan,Menikah,2,Diabetes,Hormonal,Pil KB
+Responden_452,31,Perempuan,Menikah,2,Tidak Ada,Non-Hormonal,MOW
+Responden_453,18,Laki-laki,Menikah,0,Anemia,Hormonal,Kondom
+Responden_454,19,Laki-laki,Belum Menikah,0,Lainnya,Hormonal,Kondom
+Responden_455,18,Laki-laki,Belum Menikah,0,Hipertensi,Hormonal,Kondom
+Responden_456,21,Perempuan,Belum Menikah,0,Anemia,Non-Hormonal,IUD
+Responden_457,34,Laki-laki,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_458,38,Perempuan,Menikah,2,Lainnya,Alami,Pantang Berkala
+Responden_459,42,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_460,40,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_461,25,Perempuan,Menikah,4,Lainnya,Non-Hormonal,MOW
+Responden_462,26,Perempuan,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_463,32,Laki-laki,Menikah,0,Tidak Ada,Hormonal,Kondom
+Responden_464,21,Laki-laki,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_465,38,Laki-laki,Menikah,1,Tidak Ada,Hormonal,Kondom
+Responden_466,42,Perempuan,Menikah,3,Anemia,Hormonal,Pil KB
+Responden_467,38,Laki-laki,Menikah,3,Tidak Ada,Alami,Pantang Berkala
+Responden_468,25,Laki-laki,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_469,45,Perempuan,Menikah,3,Hipertensi,Hormonal,Suntik KB
+Responden_470,25,Laki-laki,Belum Menikah,0,Anemia,Non-Hormonal,Kondom
+Responden_471,26,Perempuan,Menikah,2,Hipertensi,Non-Hormonal,MOW
+Responden_472,33,Laki-laki,Menikah,0,Tidak Ada,Hormonal,Kondom
+Responden_473,25,Laki-laki,Belum Menikah,0,Anemia,Non-Hormonal,MOP
+Responden_474,37,Laki-laki,Menikah,4,Anemia,Non-Hormonal,Kondom
+Responden_475,35,Perempuan,Menikah,2,Tidak Ada,Non-Hormonal,MOW
+Responden_476,32,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_477,20,Perempuan,Menikah,1,Diabetes,Hormonal,Suntik KB
+Responden_478,26,Perempuan,Belum Menikah,0,Diabetes,Non-Hormonal,IUD
+Responden_479,39,Perempuan,Menikah,1,Hipertensi,Alami,Menyusui
+Responden_480,34,Laki-laki,Menikah,2,Hipertensi,Non-Hormonal,Kondom
+Responden_481,43,Perempuan,Belum Menikah,0,Anemia,Alami,Menyusui
+Responden_482,30,Laki-laki,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_483,29,Perempuan,Belum Menikah,0,Anemia,Non-Hormonal,MOW
+Responden_484,39,Perempuan,Belum Menikah,0,Lainnya,Non-Hormonal,IUD
+Responden_485,32,Laki-laki,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_486,35,Perempuan,Menikah,3,Hipertensi,Hormonal,Implan
+Responden_487,40,Perempuan,Belum Menikah,0,Diabetes,Alami,Menyusui
+Responden_488,44,Perempuan,Belum Menikah,0,Diabetes,Hormonal,Implan
+Responden_489,35,Perempuan,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_490,22,Perempuan,Belum Menikah,0,Hipertensi,Alami,Menyusui
+Responden_491,34,Laki-laki,Menikah,3,Lainnya,Non-Hormonal,Kondom
+Responden_492,40,Perempuan,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_493,45,Laki-laki,Menikah,4,Diabetes,Non-Hormonal,MOP
+Responden_494,23,Perempuan,Menikah,1,Lainnya,Hormonal,Implan
+Responden_495,40,Perempuan,Menikah,0,Hipertensi,Non-Hormonal,MOW
+Responden_496,24,Perempuan,Menikah,3,Hipertensi,Alami,Pantang Berkala
+Responden_497,27,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_498,26,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_499,23,Laki-laki,Belum Menikah,0,Lainnya,Non-Hormonal,MOP
+Responden_500,30,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_501,44,Perempuan,Menikah,4,Tidak Ada,Hormonal,Implan
+Responden_502,21,Laki-laki,Menikah,3,Diabetes,Alami,Pantang Berkala
+Responden_503,39,Perempuan,Belum Menikah,0,Diabetes,Alami,Menyusui
+Responden_504,43,Laki-laki,Belum Menikah,0,Tidak Ada,Non-Hormonal,Kondom
+Responden_505,19,Perempuan,Belum Menikah,0,Anemia,Non-Hormonal,MOW
+Responden_506,38,Laki-laki,Menikah,2,Hipertensi,Hormonal,Kondom
+Responden_507,32,Perempuan,Belum Menikah,0,Tidak Ada,Non-Hormonal,MOW
+Responden_508,33,Laki-laki,Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_509,24,Perempuan,Belum Menikah,0,Hipertensi,Non-Hormonal,MOW
+Responden_510,33,Perempuan,Belum Menikah,0,Lainnya,Alami,Menyusui
+Responden_511,31,Laki-laki,Menikah,4,Lainnya,Hormonal,Kondom
+Responden_512,41,Perempuan,Menikah,4,Lainnya,Non-Hormonal,MOW
+Responden_513,22,Perempuan,Belum Menikah,0,Anemia,Hormonal,Implan
+Responden_514,43,Laki-laki,Menikah,3,Hipertensi,Non-Hormonal,Kondom
+Responden_515,27,Laki-laki,Menikah,2,Tidak Ada,Alami,Pantang Berkala
+Responden_516,37,Laki-laki,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_517,44,Laki-laki,Menikah,2,Lainnya,Hormonal,Kondom
+Responden_518,42,Laki-laki,Menikah,1,Hipertensi,Non-Hormonal,Kondom
+Responden_519,43,Perempuan,Belum Menikah,0,Tidak Ada,Hormonal,Suntik KB
+Responden_520,39,Laki-laki,Menikah,1,Anemia,Non-Hormonal,MOP
+Responden_521,31,Laki-laki,Menikah,1,Hipertensi,Alami,Pantang Berkala
+Responden_522,25,Perempuan,Belum Menikah,0,Diabetes,Non-Hormonal,IUD
+Responden_523,27,Laki-laki,Belum Menikah,0,Hipertensi,Non-Hormonal,Kondom
+Responden_524,45,Laki-laki,Belum Menikah,0,Diabetes,Non-Hormonal,Kondom
+Responden_525,45,Perempuan,Menikah,4,Anemia,Hormonal,Suntik KB
+Responden_526,40,Perempuan,Menikah,2,Hipertensi,Hormonal,Suntik KB
+Responden_527,45,Laki-laki,Belum Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_528,45,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_529,42,Perempuan,Belum Menikah,0,Tidak Ada,Non-Hormonal,MOW
+Responden_530,25,Perempuan,Menikah,2,Hipertensi,Alami,Menyusui
+Responden_531,27,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Menyusui
+Responden_532,37,Perempuan,Belum Menikah,0,Tidak Ada,Alami,Pantang Berkala
+Responden_533,29,Perempuan,Menikah,3,Diabetes,Non-Hormonal,MOW
+Responden_534,42,Perempuan,Menikah,2,Lainnya,Non-Hormonal,MOW
+Responden_535,45,Laki-laki,Menikah,1,Lainnya,Hormonal,Kondom
+Responden_536,31,Laki-laki,Menikah,0,Anemia,Non-Hormonal,Kondom
+Responden_537,28,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Pil KB
+Responden_538,39,Laki-laki,Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_539,28,Perempuan,Belum Menikah,0,Tidak Ada,Hormonal,Suntik KB
+Responden_540,36,Laki-laki,Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_541,21,Perempuan,Belum Menikah,0,Anemia,Non-Hormonal,IUD
+Responden_542,43,Perempuan,Menikah,2,Tidak Ada,Non-Hormonal,MOW
+Responden_543,33,Perempuan,Menikah,3,Hipertensi,Non-Hormonal,IUD
+Responden_544,44,Laki-laki,Menikah,1,Diabetes,Non-Hormonal,Kondom
+Responden_545,28,Perempuan,Menikah,4,Anemia,Non-Hormonal,MOW
+Responden_546,21,Laki-laki,Menikah,0,Diabetes,Alami,Pantang Berkala
+Responden_547,34,Laki-laki,Menikah,4,Tidak Ada,Hormonal,Kondom
+Responden_548,44,Laki-laki,Menikah,2,Diabetes,Hormonal,Kondom
+Responden_549,36,Laki-laki,Menikah,4,Hipertensi,Alami,Pantang Berkala
+Responden_550,32,Perempuan,Menikah,3,Lainnya,Alami,Pantang Berkala
+Responden_551,30,Laki-laki,Menikah,3,Lainnya,Hormonal,Kondom
+Responden_552,45,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Pil KB
+Responden_553,39,Laki-laki,Belum Menikah,0,Lainnya,Alami,Pantang Berkala
+Responden_554,29,Laki-laki,Menikah,2,Lainnya,Non-Hormonal,Kondom
+Responden_555,31,Perempuan,Menikah,4,Tidak Ada,Alami,Menyusui
+Responden_556,33,Perempuan,Menikah,4,Lainnya,Non-Hormonal,IUD
+Responden_557,35,Perempuan,Belum Menikah,0,Hipertensi,Hormonal,Implan
+Responden_558,41,Laki-laki,Menikah,3,Diabetes,Alami,Pantang Berkala
+Responden_559,25,Perempuan,Belum Menikah,0,Anemia,Non-Hormonal,IUD
+Responden_560,28,Laki-laki,Menikah,3,Anemia,Hormonal,Kondom
+Responden_561,30,Perempuan,Belum Menikah,0,Tidak Ada,Non-Hormonal,IUD
+Responden_562,21,Laki-laki,Belum Menikah,0,Anemia,Alami,Pantang Berkala
+Responden_563,45,Perempuan,Menikah,4,Tidak Ada,Hormonal,Pil KB
+Responden_564,41,Perempuan,Menikah,0,Lainnya,Hormonal,Suntik KB
+Responden_565,37,Perempuan,Belum Menikah,0,Lainnya,Non-Hormonal,MOW
+Responden_566,34,Laki-laki,Menikah,1,Anemia,Non-Hormonal,Kondom
+Responden_567,35,Perempuan,Belum Menikah,0,Lainnya,Non-Hormonal,MOW
+Responden_568,29,Laki-laki,Menikah,0,Anemia,Non-Hormonal,Kondom
+Responden_569,42,Laki-laki,Menikah,2,Tidak Ada,Hormonal,Kondom
+Responden_570,21,Laki-laki,Belum Menikah,0,Diabetes,Hormonal,Kondom
+Responden_571,19,Laki-laki,Belum Menikah,0,Lainnya,Non-Hormonal,MOP
+Responden_572,26,Perempuan,Menikah,2,Anemia,Non-Hormonal,MOW
+Responden_573,38,Laki-laki,Menikah,0,Tidak Ada,Non-Hormonal,MOP
+Responden_574,41,Laki-laki,Menikah,3,Hipertensi,Non-Hormonal,Kondom
+Responden_575,34,Perempuan,Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_576,22,Laki-laki,Belum Menikah,0,Tidak Ada,Hormonal,Kondom
+Responden_577,40,Laki-laki,Menikah,4,Hipertensi,Non-Hormonal,MOP
+Responden_578,23,Laki-laki,Menikah,3,Lainnya,Alami,Pantang Berkala
+Responden_579,32,Laki-laki,Menikah,4,Diabetes,Non-Hormonal,MOP
+Responden_580,40,Laki-laki,Belum Menikah,0,Tidak Ada,Non-Hormonal,MOP
+Responden_581,27,Perempuan,Belum Menikah,0,Diabetes,Hormonal,Suntik KB
+Responden_582,29,Laki-laki,Menikah,3,Lainnya,Alami,Pantang Berkala
+Responden_583,45,Laki-laki,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_584,43,Perempuan,Belum Menikah,0,Diabetes,Non-Hormonal,MOW
+Responden_585,20,Perempuan,Menikah,2,Diabetes,Alami,Menyusui
+Responden_586,31,Perempuan,Menikah,4,Tidak Ada,Non-Hormonal,MOW
+Responden_587,45,Laki-laki,Menikah,2,Lainnya,Non-Hormonal,MOP
+Responden_588,34,Laki-laki,Menikah,1,Lainnya,Hormonal,Kondom
+Responden_589,36,Perempuan,Menikah,0,Diabetes,Non-Hormonal,IUD
+Responden_590,33,Perempuan,Menikah,1,Tidak Ada,Alami,Pantang Berkala
+Responden_591,36,Laki-laki,Belum Menikah,0,Lainnya,Non-Hormonal,MOP
+Responden_592,18,Perempuan,Belum Menikah,0,Diabetes,Hormonal,Pil KB
+Responden_593,33,Laki-laki,Menikah,4,Tidak Ada,Hormonal,Kondom
+Responden_594,44,Laki-laki,Menikah,3,Tidak Ada,Alami,Pantang Berkala
+Responden_595,38,Perempuan,Menikah,0,Anemia,Non-Hormonal,IUD
+Responden_596,28,Laki-laki,Belum Menikah,0,Tidak Ada,Non-Hormonal,Kondom
+Responden_597,23,Perempuan,Belum Menikah,0,Hipertensi,Alami,Pantang Berkala
+Responden_598,44,Laki-laki,Menikah,3,Tidak Ada,Hormonal,Kondom
+Responden_599,41,Laki-laki,Menikah,3,Lainnya,Hormonal,Kondom
+Responden_600,25,Laki-laki,Menikah,3,Hipertensi,Hormonal,Kondom

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DPPKB Kota Parepare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header bagian atas -->
+  <header class="top-bar">
+    <div class="date-time">
+     <img src="assets/calender.png" alt="calendar" class="icon">
+      <span id="day-date"></span>
+      <img src="assets/clock.png" alt="clock" class="icon">
+      <span id="clock"></span>
+    </div>
+    <div class="marquee">
+      <span>Dinas Pengendalian Penduduk dan Keluarga Berencana Pemerintah Kota Parepare</span>
+    </div>
+  </header>
+
+  <!-- Header bagian bawah -->
+  <nav class="main-nav">
+    <div class="logo">
+      <img src="assets/logo.png" alt="Logo DPPKB" />
+      <a href="login admin.html" class="login-btn">Masuk</a>
+    </div>
+    <ul class="menu">
+      <li><a href="beranda.html">Beranda</a></li>
+      <li class="dropdown">
+        <a href="#">Informasi </a>
+        <ul class="submenu">
+            <li><a href="list informasi.html">List Informasi</a></li>
+            <li><a href="agenda.html">Agenda</a></li>
+        </ul></li>
+      <li class="dropdown">
+        <a href="#">Profil DPPKB</a>
+        <ul class="submenu">
+             <li><a href="struktur organisasi.html">Struktur Organisasi</a></li>
+             <li><a href="tugas.html">Tugas Pokok &amp; Fungsi</a></li>
+        </ul>
+      </li>
+      <li><a href="edukasi.html">Edukasi</a></li>
+    </ul>
+  </nav>
+
+  <!-- Bagian gambar utama -->
+  <section class="hero">
+   <img src="assets/hero.jpg" alt="DPPKB Parepare" class="hero-img" />
+  </section>
+
+  <!-- Bagian deskripsi DPPKB -->
+  <section class="about fade-in">
+    <div class="about-image">
+    <img src="assets/Ilustrasi.png" alt="Ilustrasi DPPKB" />
+  </div>
+
+    <div class="about-content">
+        <h2>DPPKB Kota Parepare</h2>
+        <p>
+      Membangun masyarakat Kota Parepare yang sehat, sejahtera, dan mandiri
+      melalui pengendalian penduduk serta pelayanan keluarga berencana yang
+      bermutu, adil, dan merata, dengan berlandaskan nilai budaya dan agama.
+        </p>
+        </div>
+  </section>
+
+  <section class="apps">
+  <h2>APLIKASI DPPKB PAREPARE</h2>
+  <div class="app-grid">
+    <div class="app-card">
+        <img src="assets/bkkbn.jpg" alt="Logo Aplikasi 1">
+    </div>
+    <div class="app-card">
+        <img src="assets/COMING.png" alt="Logo Aplikasi 1">
+    </div>
+    <div class="app-card">
+        <img src="assets/COMING.png" alt="Logo Aplikasi 1">
+    </div>
+    <div class="app-card">
+        <img src="assets/COMING.png" alt="Logo Aplikasi 1">
+    </div>
+    <div class="app-card">
+        <img src="assets/COMING.png" alt="Logo Aplikasi 1">
+    </div>
+    <div class="app-card">
+        <img src="assets/COMING.png" alt="Logo Aplikasi 1">
+    </div>
+  </div>
+  </section>
+
+  <section class="consult">
+  <div class="consult-content">
+    <h2>Yuk Konsultasi !</h2>
+    <h3>Konsultasi Lebih Mudah dengan SmartKB</h3>
+    <p>
+      Cukup masukkan data diri Anda seperti usia, jumlah anak, dan riwayat kesehatan.
+      Sistem cerdas kami akan memberikan rekomendasi metode KB yang sesuai dengan
+      kebutuhan Anda, secara cepat dan personal.
+    </p>
+    <a href="form%20konsultasi.html" class="consult-btn">Konsul Disini</a>
+  </div>
+
+  <div class="consult-image">
+    <img src="assets/konsultasi.png" alt="Ilustrasi Konsultasi">
+  </div>
+  </section>
+
+  <section class="stok">
+  <div class="stok-header">
+    <h2>CEK STOK ALAT KONTRASEPSI REAL TIME</h2>
+  </div>
+
+  <div class="stok-grid">
+    <div class="stok-card">
+      <img src="assets/condom.png" alt="Kondom">
+      <h3>Kondom</h3>
+      <p id="kondom-status" class="stok-status">Memuat...</p>
+    </div>
+    <div class="stok-card">
+      <img src="assets/pilkb.png" alt="Pil KB">
+      <h3>Pil KB</h3>
+    </div>
+    <div class="stok-card">
+      <img src="assets/suntik.png" alt="Suntik KB">
+      <h3>Suntik KB</h3>
+    </div>
+  </div>
+  </section>
+
+  <section class="lokasi fade-in-up">
+  <h2>Lokasi DPPKB Pemerintah Kota Parepare</h2>
+  <div id="map"></div>
+</section>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script>
+  // ===== FIREBASE CONFIG =====
+const firebaseConfig = {
+  databaseURL: "https://gensmartptc-ea21d-default-rtdb.asia-southeast1.firebasedatabase.app/"
+};
+
+// Init Firebase
+firebase.initializeApp(firebaseConfig);
+const database = firebase.database();
+
+// Ambil elemen
+const statusEl = document.getElementById("kondom-status");
+const cardEl = document.getElementById("kondom-card");
+
+// Listener realtime
+database.ref("/stok/kondom").on("value", (snapshot) => {
+  const data = snapshot.val();
+  if (!data) return;
+
+  const status = data.status;
+
+  statusEl.textContent = status;
+
+  // Reset class
+  statusEl.className = "stok-status";
+
+  if (status === "BANYAK") {
+    statusEl.classList.add("stok-banyak");
+  } else if (status === "MASIH ADA") {
+    statusEl.classList.add("stok-ada");
+  } else {
+    statusEl.classList.add("stok-habis");
+  }
+});
+
+</script>
+<script src="script.js"></script>
+
+</body>
+<!-- Script Leaflet (wajib di bawah body) -->
+<link 
+  rel="stylesheet" 
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+<script 
+  src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+</script>
+
+<script>
+  // Inisialisasi peta
+  var map = L.map('map').setView([-4.010276, 119.623196], 16); // Koordinat Parepare
+
+  // Tambahkan layer OpenStreetMap
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/">OpenStreetMap</a> contributors'
+  }).addTo(map);
+
+  // Tambahkan marker lokasi DPPKB Parepare
+  L.marker([-4.029722, 119.632032])
+    .addTo(map)
+    .bindPopup('<b>DPPKB Kota Parepare</b><br>Jl. Jenderal Sudirman No.107, Cappa Galung')
+    .openPopup();
+</script>
+
+<div class="footer-container">
+  <footer class="footer">
+    <div class="footer-left">
+      <img src="assets/logo.png" alt="Logo DPPKB Parepare" class="footer-logo" />
+      <p>
+        Dinas Pengendalian Penduduk <br />
+        dan Keluarga Berencana <br />
+        Pemerintah Kota Parepare
+      </p>
+    </div>
+
+    <div class="footer-right">
+      <div class="footer-column">
+        <h3>KONTAK</h3>
+        <p>+123 4567 89</p>
+      </div>
+
+      <div class="footer-column">
+        <h3>ALAMAT</h3>
+        <p>
+          Jl. Jenderal Sudirman No.107, Cappa Galung, <br />
+          Kec. Bacukiki Bar., Kota Parepare, <br />
+          Sulawesi Selatan 91125
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h3>FOLLOW US</h3>
+        <div class="social">
+          <a
+            href="https://www.instagram.com/dppkbkotaparepare"
+            target="_blank"
+            class="social-link"
+          >
+            <img src="assets/ig.png" alt="Instagram" class="social-icon" />
+          </a>
+          <span>@dppkbkotaparepare</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+</html>

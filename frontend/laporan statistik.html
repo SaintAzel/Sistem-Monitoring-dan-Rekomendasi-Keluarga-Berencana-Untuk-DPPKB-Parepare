@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DPPKB Kota Parepare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header bagian atas -->
+  <header class="top-bar">
+    <div class="date-time">
+     <img src="assets/calender.png" alt="calendar" class="icon">
+      <span id="day-date"></span>
+      <img src="assets/clock.png" alt="clock" class="icon">
+      <span id="clock"></span>
+    </div>
+    <div class="marquee">
+      <span>Dinas Pengendalian Penduduk dan Keluarga Berencana Pemerintah Kota Parepare</span>
+    </div>
+  </header>
+
+  <!-- Header bagian bawah -->
+  <nav class="main-nav">
+    <div class="logo">
+      <img src="assets/logo.png" alt="Logo DPPKB" />
+    </div>
+    <ul class="menu">
+      <li><a href="dashboard admin.html">Dashboard</a></li>
+      <li><a href="data konsultasi.html">Data Konsultasi</a></li>
+      <li><a href="manajemen edukasi.html">Kelola Konten</a></li>
+      <li><a href="laporan statistik.html">Laporan</a></li>
+    </ul>
+  </nav>
+  <div class="grafik">
+    <div class="left-section">
+      <div class=" grafik card">
+        <h3>Grafik Jumlah Konsultasi</h3>
+        <canvas id="chartJumlahKonsultasi"></canvas>
+      </div>
+
+      <div class="grafik card">
+        <h3>Piechart Distribusi Metode KB</h3>
+        <canvas id="chartMetodeKB"></canvas>
+      </div>
+    </div>
+
+    <div class="right-section grafik">
+      <div class="card big-card">
+        <h3>Statistik Pengguna Berdasarkan Umur/Jumlah Anak</h3>
+        <canvas id="chartUmurAnak"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tombol Unduh Laporan -->
+  <button id="downloadPdf" class="download-btn">Unduh Laporan</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+  <script>
+   /* ============================================================
+   Grafik Jumlah Konsultasi (Line Chart)
+   ============================================================ */
+async function loadChartJumlahKonsultasi() {
+  const el = document.getElementById("chartJumlahKonsultasi");
+  if (!el) return;
+
+  try {
+    const res = await fetch("http://127.0.0.1:5000/admin/chart-jumlah-konsultasi");
+    const data = await res.json();
+
+    if (!Array.isArray(data)) {
+      console.error("Data bukan array:", data);
+      return;
+    }
+
+    const labels = data.map(row => row.bulan);
+    const values = data.map(row => row.total);
+
+    new Chart(el, {
+      type: "line",
+      data: {
+        labels: labels,
+        datasets: [{
+          label: "Jumlah Konsultasi",
+          data: values,
+          borderColor: "#5b00a1",
+          backgroundColor: "rgba(160, 32, 240, 0.2)",
+          fill: true,
+          tension: 0.3
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: { legend: { display: false } }
+      }
+    });
+
+  } catch (error) {
+    console.error("Gagal memuat chart Jumlah Konsultasi:", error);
+  }
+}
+
+/* ============================================================
+   Pie Chart Distribusi Metode KB
+   ============================================================ */
+async function loadChartMetodeKB() {
+  const el = document.getElementById("chartMetodeKB");
+  if (!el) return;
+
+  try {
+    const res = await fetch("http://127.0.0.1:5000/admin/chart-metode-kb");
+    const data = await res.json();
+
+    const labels = data.map(row => row.metode || "Tidak Ada");
+    const values = data.map(row => row.total);
+
+    new Chart(el, {
+      type: "pie",
+      data: {
+        labels: labels,
+        datasets: [{
+          data: values,
+          backgroundColor: ["#8b5cf6", "#a855f7", "#c084fc", "#d8b4fe", "#ede9fe"]
+        }]
+      },
+      options: { responsive: true }
+    });
+
+  } catch (error) {
+    console.error("Gagal memuat chart Metode KB:", error);
+  }
+}
+
+
+/* ============================================================
+   Grafik Umur dan Jumlah Anak (Bar Chart)
+   ============================================================ */
+async function loadChartUmurAnak() {
+  const el = document.getElementById("chartUmurAnak");
+  if (!el) return;
+
+  try {
+    const res = await fetch("http://127.0.0.1:5000/admin/chart-umur-anak");
+    const data = await res.json();
+
+    // Kelompok umur
+    const ageGroups = ["<25", "25-30", "31-35", "36-40", ">40"];
+
+    // Pisahkan berdasarkan total anak
+    const dataset1 = []; // 1 anak
+    const dataset2 = []; // 2 anak
+    const dataset3 = []; // 3+ anak
+
+    ageGroups.forEach(age => {
+      const group = data.filter(row => {
+        const umur = parseInt(row.umur);
+
+        if (age === "<25") return umur < 25;
+        if (age === ">40") return umur > 40;
+        if (age === "25-30") return umur >= 25 && umur <= 30;
+        if (age === "31-35") return umur >= 31 && umur <= 35;
+        if (age === "36-40") return umur >= 36 && umur <= 40;
+      });
+
+      dataset1.push(group.filter(x => x.jumlah_anak == 1).reduce((a, b) => a + b.total, 0));
+      dataset2.push(group.filter(x => x.jumlah_anak == 2).reduce((a, b) => a + b.total, 0));
+      dataset3.push(group.filter(x => x.jumlah_anak >= 3).reduce((a, b) => a + b.total, 0));
+    });
+
+    new Chart(el, {
+      type: "bar",
+      data: {
+        labels: ageGroups,
+        datasets: [
+          { label: "1 Anak", data: dataset1, backgroundColor: "#8b5cf6" },
+          { label: "2 Anak", data: dataset2, backgroundColor: "#c084fc" },
+          { label: "3+ Anak", data: dataset3, backgroundColor: "#e9d5ff" }
+        ]
+      },
+      options: {
+        responsive: true,
+        scales: { y: { beginAtZero: true } }
+      }
+    });
+
+  } catch (error) {
+    console.error("Gagal memuat chart Umur & Anak:", error);
+  }
+}
+
+
+/* ============================================================
+   Eksekusi Semua Grafik
+   ============================================================ */
+  loadChartJumlahKonsultasi();
+  loadChartMetodeKB();
+  loadChartUmurAnak();
+  </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+document.getElementById("downloadPdf").addEventListener("click", async () => {
+  const { jsPDF } = window.jspdf;
+
+  const pdf = new jsPDF("p", "mm", "a4"); // portrait, millimeter, A4 size
+  const element = document.body; // atau pilih container tertentu
+
+  // export halaman menjadi gambar dengan html2canvas
+  const canvas = await html2canvas(element, { scale: 2 });
+  const imgData = canvas.toDataURL("image/png");
+
+  // hitung ukuran supaya pas di A4
+  const imgWidth = 210;
+  const imgHeight = (canvas.height * imgWidth) / canvas.width;
+
+  pdf.addImage(imgData, "PNG", 0, 0, imgWidth, imgHeight);
+  pdf.save("laporan-statistik.pdf");
+});
+</script>
+
+</body>
+</html>

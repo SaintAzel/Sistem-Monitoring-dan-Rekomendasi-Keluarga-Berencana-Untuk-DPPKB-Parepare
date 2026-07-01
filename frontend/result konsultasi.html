@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DPPKB Kota Parepare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header bagian atas -->
+  <header class="top-bar">
+    <div class="date-time">
+      <img src="assets/calender.png" alt="calendar" class="icon">
+      <span id="day-date"></span>
+      <img src="assets/clock.png" alt="clock" class="icon">
+      <span id="clock"></span>
+    </div>
+    <div class="marquee">
+      <span>Dinas Pengendalian Penduduk dan Keluarga Berencana Pemerintah Kota Parepare</span>
+    </div>
+  </header>
+
+  <!-- Header bagian bawah -->
+  <nav class="main-nav">
+    <div class="logo">
+      <img src="assets/logo.png" alt="Logo DPPKB" />
+    </div>
+    <ul class="menu">
+      <li><a href="beranda.html">Beranda</a></li>
+      <li class="dropdown">
+        <a href="#">Informasi</a>
+        <ul class="submenu">
+          <li><a href="list informasi.html">List Informasi</a></li>
+          <li><a href="agenda.html">Agenda</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a href="#">Profil DPPKB</a>
+        <ul class="submenu">
+          <li><a href="struktur organisasi.html">Struktur Organisasi</a></li>
+          <li><a href="tugas.html">Tugas Pokok & Fungsi</a></li>
+        </ul>
+      </li>
+      <li><a href="edukasi.html">Edukasi</a></li>
+    </ul>
+  </nav>
+
+  <!-- HASIL KONSULTASI -->
+  <section class="result-section">
+    <h2>BERIKUT HASIL KONSULTASI ANDA</h2>
+
+    <div class="result-card">
+
+      <!-- 🔹 SAMBUTAN USER -->
+      <p class="greeting">
+        Halo, <span id="namaUser">...</span> 👋
+      </p>
+
+      <!-- 🔹 BOX GAMBAR -->
+      <div class="result-box">
+        <img src="assets/resut.png" alt="Ilustrasi Konsultasi">
+      </div>
+
+      <!-- 🔹 HASIL -->
+      <p class="result-text">
+        Berdasarkan Data Diri Anda, Metode yang kami sarankan adalah
+        <span class="highlight">...</span>
+      </p>
+
+      <!-- 🔹 KONTAK -->
+      <div class="contact-box">
+        <p>Jika ingin konsultasi langsung, silahkan hubungi staff kami.</p>
+        <a href="https://wa.me/628123456789" target="_blank" class="whatsapp-btn">
+          <img src="assets/wa.png" alt="WhatsApp" />
+          <span>Hubungi via WhatsApp</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+  <script src="form-konsultasi.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

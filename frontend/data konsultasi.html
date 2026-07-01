@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DPPKB Kota Parepare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header bagian atas -->
+  <header class="top-bar">
+    <div class="date-time">
+     <img src="assets/calender.png" alt="calendar" class="icon">
+      <span id="day-date"></span>
+      <img src="assets/clock.png" alt="clock" class="icon">
+      <span id="clock"></span>
+    </div>
+    <div class="marquee">
+      <span>Dinas Pengendalian Penduduk dan Keluarga Berencana Pemerintah Kota Parepare</span>
+    </div>
+  </header>
+
+  <!-- Header bagian bawah -->
+  <nav class="main-nav">
+    <div class="logo">
+      <img src="assets/logo.png" alt="Logo DPPKB" />
+    </div>
+    <ul class="menu">
+      <li><a href="dashboard admin.html">Dashboard</a></li>
+      <li><a href="data konsultasi.html">Data Konsultasi</a></li>
+      <li><a href="manajemen edukasi.html">Kelola Konten</a></li>
+      <li><a href="laporan statistik.html">Laporan</a></li>
+    </ul>
+  </nav>
+   <!-- ===== Konten Utama ===== -->
+  <main class="content">
+    <div class="search-section">
+    </div>
+
+    <div class="data-card">
+      <table id="dataKonsultasiTable">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Umur</th>
+            <th>Metode yang Disarankan</th>
+            <th>Tanggal</th>
+          </tr>
+        </thead>
+        <tbody id="tabel-konsultasi-body">
+    <!-- Data akan dimasukkan otomatis lewat JS -->
+        </tbody>
+      </table>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>

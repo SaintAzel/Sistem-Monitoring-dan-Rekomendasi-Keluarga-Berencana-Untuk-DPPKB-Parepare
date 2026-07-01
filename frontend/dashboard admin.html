@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DPPKB Kota Parepare - Dashboard Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- ===== HEADER ATAS ===== -->
+<header class="top-bar">
+  <div class="date-time">
+    <img src="assets/calender.png" class="icon">
+    <span id="day-date"></span>
+    <img src="assets/clock.png" class="icon">
+    <span id="clock"></span>
+  </div>
+  <div class="marquee">
+    <span>Dinas Pengendalian Penduduk dan Keluarga Berencana Pemerintah Kota Parepare</span>
+  </div>
+</header>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="main-nav">
+  <div class="logo">
+    <img src="assets/logo.png" alt="Logo DPPKB" />
+  </div>
+  <ul class="menu">
+    <li><a href="dashboard admin.html">Dashboard</a></li>
+    <li><a href="data konsultasi.html">Data Konsultasi</a></li>
+    <li><a href="manajemen edukasi.html">Kelola Konten</a></li>
+    <li><a href="laporan statistik.html">Laporan</a></li>
+  </ul>
+</nav>
+
+<!-- ===== MAIN CONTAINER ===== -->
+<main class="dashboard-container">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar">
+    <div class="profile-section">
+      <div class="profile-img">
+        <img src="assets/person.png" alt="Profil Admin" />
+      </div>
+      <h2>PROFIL ADMIN</h2>
+      <p><strong>Nama</strong> : Admin Utama</p>
+      <p><strong>Jabatan</strong> : Petugas Konsultasi</p>
+      <button class="logout-btn">LOGOUT</button>
+    </div>
+  </aside>
+
+  <!-- ===== DASHBOARD CONTENT ===== -->
+  <section class="dashboard">
+
+    <!-- CHART ATAS -->
+    <div class="card large">
+      <h3>📈 Jumlah Pengguna Terdaftar</h3>
+      <canvas id="userChart"></canvas>
+    </div>
+
+    <!-- CARD TENGAH -->
+    <div class="card-row">
+      <div class="card small">
+        <h3>👥 Pengguna Terdaftar</h3>
+        <p id="totalUsers">0</p>
+      </div>
+
+      <div class="card small">
+        <h3>📋 Konsultasi Masuk</h3>
+        <p id="consultToday">0 Hari Ini</p>
+        <p id="consultTotal">(Total: 0)</p>
+      </div>
+
+      <div class="card small">
+        <h3>💊 Stok KB Tersedia</h3>
+        <p id="admin-stok-status">Memuat...</p>
+        <small id="admin-stok-jarak"></small>
+      </div>
+    </div>
+
+    <!-- CHART BAWAH -->
+    <div class="card large bottom">
+      <h3>📨 Jumlah Konsultasi Masuk</h3>
+      <p id="totalConsultations">Total: 0 Konsultasi</p>
+      <canvas id="consultChart"></canvas>
+    </div>
+
+  </section>
+</main>
+
+<!-- ================== SCRIPT ================== -->
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+
+<!-- ===== FIREBASE STOK REALTIME ===== -->
+<script>
+  const firebaseConfig = {
+    databaseURL: "https://gensmartptc-ea21d-default-rtdb.asia-southeast1.firebasedatabase.app/"
+  };
+
+  if (!firebase.apps.length) {
+    firebase.initializeApp(firebaseConfig);
+  }
+
+  const database = firebase.database();
+
+  const statusEl = document.getElementById("admin-stok-status");
+  const jarakEl  = document.getElementById("admin-stok-jarak");
+
+  database.ref("/stok/kondom").on("value", (snapshot) => {
+    const data = snapshot.val();
+    if (!data) return;
+
+    statusEl.textContent = data.status;
+    jarakEl.textContent  = `Jarak sensor: ${data.jarak} cm`;
+
+    statusEl.style.fontWeight = "bold";
+
+    if (data.status === "BANYAK") {
+      statusEl.style.color = "#2ecc71";
+    } else if (data.status === "MASIH ADA") {
+      statusEl.style.color = "#f1c40f";
+    } else {
+      statusEl.style.color = "#e74c3c";
+    }
+  });
+</script>
+
+<!-- Script chart & dashboard lainnya -->
+<script src="script.js"></script>
+
+</body>
+</html>

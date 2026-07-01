@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Informasi - DPPKB Parepare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header atas -->
+  <header class="top-bar">
+    <div class="date-time">
+      <img src="assets/calender.png" alt="calendar" class="icon">
+      <span id="day-date"></span>
+      <img src="assets/clock.png" alt="clock" class="icon">
+      <span id="clock"></span>
+    </div>
+    <div class="marquee">
+      <span>Dinas Pengendalian Penduduk dan Keluarga Berencana Pemerintah Kota Parepare</span>
+    </div>
+  </header>
+
+  <!-- Nav -->
+  <nav class="main-nav">
+    <div class="logo">
+      <img src="assets/logo.png" alt="Logo DPPKB" />
+      <a href="login admin.html" class="login-btn">Masuk</a>
+    </div>
+    <ul class="menu">
+      <li><a href="beranda.html">Beranda</a></li>
+      <li class="dropdown">
+        <a href="#">Informasi</a>
+        <ul class="submenu">
+          <li><a href="list informasi.html">List Informasi</a></li>
+          <li><a href="agenda.html">Agenda</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a href="#">Profil DPPKB</a>
+        <ul class="submenu">
+          <li><a href="struktur organisasi.html">Struktur Organisasi</a></li>
+          <li><a href="tugas.html">Tugas Pokok & Fungsi</a></li>
+        </ul>
+      </li>
+      <li><a href="edukasi.html">Edukasi</a></li>
+    </ul>
+  </nav>
+
+  <!-- Konten -->
+  <div class="detail-container">
+    <div id="detailContent" class="detail-card">
+      <p style="text-align:center; color:#666;">Memuat informasi...</p>
+    </div>
+  </div>
+
+  <!-- Footer (sama persis edukasi, aman dipakai ulang) -->
+  <div class="footer-container">
+    <footer class="footer">
+      <div class="footer-left">
+        <img src="assets/logo.png" class="footer-logo" />
+        <p>
+          Dinas Pengendalian Penduduk <br />
+          dan Keluarga Berencana <br />
+          Pemerintah Kota Parepare
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get("id");
+  const container = document.getElementById("detailContent");
+
+  const API = "http://127.0.0.1:5000/admin/konten";
+
+  if (!id) {
+    container.innerHTML = `<p style="color:red; text-align:center;">ID informasi tidak ditemukan.</p>`;
+    return;
+  }
+
+  function escapeHtml(str) {
+    return String(str || "").replace(/[&<>"']/g, m =>
+      ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;", "'":"&#039;" }[m])
+    );
+  }
+
+  function buildImageUrl(filename) {
+    if (!filename) return "";
+    const clean = filename.replace(/^uploads\//, "");
+    return `http://127.0.0.1:5000/uploads/${encodeURIComponent(clean)}`;
+  }
+
+  async function loadDetail() {
+    try {
+      const res = await fetch(API);
+      const data = await res.json();
+
+      const item = data.find(k =>
+        String(k.id) === String(id) &&
+        String(k.kategori).toLowerCase() === "informasi"
+      );
+
+      if (!item) {
+        container.innerHTML = `<p style="color:red; text-align:center;">Informasi tidak ditemukan.</p>`;
+        return;
+      }
+
+      container.innerHTML = `
+        ${item.gambar ? `<img src="${buildImageUrl(item.gambar)}" class="detail-image">` : ""}
+        <h2 class="detail-title">${escapeHtml(item.judul)}</h2>
+        <p class="detail-desc">${escapeHtml(item.deskripsi)}</p>
+        <button onclick="history.back()" class="back-btn">← Kembali</button>
+      `;
+
+    } catch (err) {
+      console.error(err);
+      container.innerHTML = `<p style="color:red; text-align:center;">Gagal memuat data.</p>`;
+    }
+  }
+
+  loadDetail();
+});
+  </script>
+</body>
+</html>
